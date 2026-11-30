@@ -4,6 +4,11 @@ updates:
     directory: "/source"
     schedule:
       interval: "daily"
+    groups:
+      gomod-minor-patch:
+        update-types:
+          - minor
+          - patch
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
@@ -12,3 +17,8 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      github-actions-minor-patch:
+        update-types:
+          - minor
+          - patch
